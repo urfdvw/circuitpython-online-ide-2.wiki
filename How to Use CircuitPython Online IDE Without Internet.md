@@ -1,5 +1,3 @@
-# How to Use CircuitPython Online IDE Without Internet
-
 ## Install the IDE as PWA (Progressive Web App)
 
 ## Download the Portable Release
