@@ -14,4 +14,5 @@
 - [About](https://github.com/urfdvw/CircuitPython-online-IDE2/wiki/About)
 - [Contact](https://github.com/urfdvw/CircuitPython-online-IDE2/wiki/Contact)
 - [Version Histories](https://github.com/urfdvw/CircuitPython-online-IDE2/wiki/Version%20Histories)
+- [Planned features](https://github.com/urfdvw/CircuitPython-online-IDE2/wiki/Planned%20features)
 - [Contribute](https://github.com/urfdvw/CircuitPython-online-IDE2/wiki/Contribute)
