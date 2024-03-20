@@ -1,4 +1,5 @@
-For bug report, feature request
-, please fill in this [Feedback Survey](https://docs.google.com/forms/d/e/1FAIpQLSdupiJIRViFwPpuQC1hMp8gRvhxACLoAjgepm_-IRZumwK7Cg/viewform?usp=sf_link) or create a Github Issue.
+Visit [CircuitPy.Online](https://urfdvw.github.io/CircuitPython-online-IDE2/) to run CircuitPython Online IDE.
 
-For all other inquiries, feel free to email me at urfdvw@gmail.com.
+[About](https://github.com/urfdvw/CircuitPython-online-IDE2/wiki/About),
+[Feedback](https://github.com/urfdvw/CircuitPython-online-IDE2/wiki/Feedback),
+[License](https://github.com/urfdvw/CircuitPython-online-IDE2/blob/main/LICENSE)
