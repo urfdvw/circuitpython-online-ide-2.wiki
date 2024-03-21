@@ -10,4 +10,7 @@ Significant updates from version 1.0 Beta include:
     - Extensibility
     - Maintainability
 
+Release note:
+[![Version 2.0 alpha release note](https://img.youtube.com/vi/tL8DHhC1H10/0.jpg)](https://www.youtube.com/watch?v=tL8DHhC1H10)
+
 Please note: Due to the high frequency of bug fixes in the Alpha stage, patch version numbers will not be assigned until the update to Beta.

@@ -16,7 +16,7 @@
 
 ### Project Information
 - [[About]]
-- [[Giving feedback]]
+- [[Feedback and Code Contribution]]
 - [[Version history]]
 
 ### MISC
