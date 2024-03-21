@@ -1,5 +1,3 @@
-# Quick Start Guide
-
 ## Set up
 - Connect your CircuitPython-supported microcontroller board with your computer via a USB cable.
 - **Open the [CircuitPython online IDE](https://urfdvw.github.io/CircuitPython-online-IDE2/).** in supported browser (Chrome, Edge ...)

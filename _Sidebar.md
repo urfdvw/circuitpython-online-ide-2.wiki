@@ -1,7 +1,7 @@
 - [Home](https://github.com/urfdvw/CircuitPython-online-IDE2/wiki/Home)
 
-### UI Documentations
-- [Quick start](https://github.com/urfdvw/CircuitPython-online-IDE2/wiki/Quick%20start)
+### IDE Help
+- [[Quick start|Quick start]]
 - [UI general](https://github.com/urfdvw/CircuitPython-online-IDE2/wiki/UI%20general)
 - [Folder View](https://github.com/urfdvw/CircuitPython-online-IDE2/wiki/Folder%20View)
 - [Editor](https://github.com/urfdvw/CircuitPython-online-IDE2/wiki/Editor)
