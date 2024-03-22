@@ -1,14 +1,10 @@
-# Plot (Raw)
-
-To use the plot feature in CircuitPython Online IDE,
-Click on Menu -> Tools -> Plot.
-This will open the Plot tab.
-
 You will need to write CircuitPython code to print data through `print()` function.
 These data will show up in [[Serial Console]] first.
 The Plot tab is responsible for convert these data into plot.
 
-How to use plot
+## How to use
+- To use the plot feature in CircuitPython Online IDE, click on Menu -> Tools -> Plot.
+    - This will open the Plot tab.
 - You need to start the plot by **print out** `startplot: xname y1name y2name ...`, separated by space.
     - In python, this is done by `print("startplot:", "xname", "y1name", "y2name")`.
     - no space allowed in the names, use `_` instead.
@@ -21,7 +17,7 @@ How to use plot
     - Choose whether or not you want to truncate the data to only keep the most recent n data point
 - Plot can be real-time if you open the plot tab while the data is developing.
 
-Example of plot code
+## Example of plot code
 
 ```python
 """
