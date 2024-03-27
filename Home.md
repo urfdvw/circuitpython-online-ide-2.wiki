@@ -11,6 +11,6 @@ It includes essential tools and useful features for CirtuitPython microcontrolle
 
 ## Why
 The goal is to provide a CircuitPython IDE with **Zero-Installation**, that can be helpful for
-- anyone wants to start/work on a project quickly
-- people who are working on public computers
 - teachers and students
+- people who are working on public computers
+- anyone wants to start/work on a project quickly
