@@ -5,10 +5,10 @@
 The plot feature available in the CircuitPython Online IDE is highly beneficial when working with sensors or monitoring variable value changes.
 
 You will need to write CircuitPython code to print data through the `print()` function.
-This data will first show up in the [[Serial Console]].
+This data will first appear in the [[Serial Console]].
 The Plot tab is responsible for converting this data into a plot.
 
-## How to use
+## How to Use
 - To use the plot feature in the CircuitPython Online IDE, click on Menu -> Tools -> Plot.
     - This will open the Plot tab.
 - You need to start the plot by **printing** `startplot: xname y1name y2name ...`, separated by space.
@@ -41,14 +41,14 @@ for i in range(100):
 
 ## Settings
 - Use first column as x-axis:
-    - When checked, the first data column will be used for x-axis
+    - When checked, the first data column will be used for the x-axis.
     - Otherwise, all columns of the data are considered parallel y-axes,
         and the x-axis on the figure will be the index.
 - Truncate history points:
-    - When checked, will only keep up to a certain number of data points
-    - Otherwise, will keep all history
+    - When checked, will only keep up to a certain number of data points.
+    - Otherwise, will keep all history.
 - Maximum number of history points to keep:
     - This is only effective when "Truncate history points" is checked.
 
 ## Notes
-- The plot can be real-time if you keep the plot tab open while the data is being developed.
+- The plot can be real-time if you keep the plot tab open while the data is being generated.
