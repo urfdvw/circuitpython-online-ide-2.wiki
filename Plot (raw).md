@@ -5,7 +5,7 @@
 The plot feature available in the CircuitPython Online IDE is highly beneficial when working with sensors or monitoring variable value changes.
 
 You will need to write CircuitPython code to print data through the `print()` function.
-This data will first appear in the [[Serial Console]].
+This data will first appear in the **Serial Console**.
 The Plot tab is responsible for converting this data into a plot.
 
 ## How to Use
