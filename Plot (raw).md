@@ -1,3 +1,9 @@
+- To open the **Plot** tab: Menu -> Tools -> Plot
+- To open **Plot** settings: Settings -> Plot
+
+## Introduction
+The plot feature available in the CircuitPython Online IDE is highly beneficial when working with sensors or monitoring variable value changes.
+
 You will need to write CircuitPython code to print data through the `print()` function.
 This data will first show up in the [[Serial Console]].
 The Plot tab is responsible for converting this data into a plot.
@@ -10,14 +16,8 @@ The Plot tab is responsible for converting this data into a plot.
     - No space is allowed in the names; use `_` instead.
 - Plot data should immediately follow the start line in the **serial output**. Each line should contain the data for one timestep, `xdata y1data y2data ...`, separated by space.
     - In Python, this is done by `print(xdata, y1data, y2data)`, where `xdata` and similar variables are `int` or `float`.
-- Plot configurations can be changed in [[Settings]] under "Plot".
-    - Check "Use first column as x-axis" to use the first dimension as the x-axis.
-        Otherwise, all dimensions of the data are considered parallel y-axes,
-        and the x-axis on the figure will be the index.
-    - Choose whether or not you want to truncate the data to only keep the most recent n data points.
-- The plot can be real-time if you open the plot tab while the data is being developed.
 
-## Example of plot code
+### Example of plot code
 
 ```python
 """
@@ -38,3 +38,17 @@ for i in range(100):
     # column separated by `,` in `print()`
     print(t*math.cos(t), t*math.sin(t))
 ```
+
+## Settings
+- Use first column as x-axis:
+    - When checked, the first data column will be used for x-axis
+    - Otherwise, all columns of the data are considered parallel y-axes,
+        and the x-axis on the figure will be the index.
+- Truncate history points:
+    - When checked, will only keep up to a certain number of data points
+    - Otherwise, will keep all history
+- Maximum number of history points to keep:
+    - This is only effective when "Truncate history points" is checked.
+
+## Notes
+- The plot can be real-time if you keep the plot tab open while the data is being developed.
