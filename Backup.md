@@ -1,20 +1,20 @@
-- To open **Backup** tab: Menu -> Tools -> Backup
+- To open the **Backup** tab: Menu -> Tools -> Backup
 - To open **Backup** settings: Settings -> Backup
-- To connect to backup folder directly: Menu -> Connect -> Backup Folder
+- To connect to the backup folder directly: Menu -> Connect -> Backup Folder
 
 ## Introduction
 
 When working directly with code files on the microcontroller,
 leveraging backup tools such as cloud storage or version control systems like Git proves challenging.
 Manual file copying isn't the optimal approach.
-The "Backup" feature within CircuitPython Online IDE offers a convenient solution to this issue.
+The "Backup" feature within the CircuitPython Online IDE offers a convenient solution to this issue.
 
 Aside from the "CircuitPy" drive located on the microcontroller,
 users have the option to open an additional backup folder on their computer.
-The IDE will automatically copy all files from the CircuitPy drive to the backup folder
+The IDE will automatically copy all files from the CircuitPy drive to the backup folder,
 either periodically or upon request.
 
-## How to use
+## How to Use
 
 ### Manual Backup
 - Navigate to the **Backup** tab.
@@ -30,10 +30,10 @@ either periodically or upon request.
 
 ## Settings
 - Auto backup by period:
-    - Check this item to enable periodic backup
+    - Check this item to enable periodic backup.
 - Backup period length (minutes):
-    - Only taking effect when periodic backup is enabled
-- Clean up before each backup
+    - This is only effective when periodic backup is enabled.
+- Clean up before each backup:
     - When checked, all contents within the backup folder will be deleted prior to backup.
     - If unchecked, the backup process will only overwrite files with matching names.
     
