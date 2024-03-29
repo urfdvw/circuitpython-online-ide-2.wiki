@@ -8,7 +8,7 @@ Version: 2.0 Alpha
 
 ## Contact Me
 
-For IDE feedback, please check [Feedback and Code Contribution](https://github.com/urfdvw/CircuitPython-online-IDE2/wiki/Feedback-and-Code-Contribution). For other communications, please send an email to `urfdvw@gmail.com`. For the latest updates on the IDE and my DIY projects, please follow me on:
+For IDE feedback, please check [Feedback and Code Contribution](https://github.com/urfdvw/circuitpython-online-ide-2/wiki/Feedback-and-Code-Contribution). For other communications, please send an email to `urfdvw@gmail.com`. For the latest updates on the IDE and my DIY projects, please follow me on:
 
 -   Twitter: [@River\_\_\_Wang](https://twitter.com/River___Wang)
 -   YouTube: [@Riverwang](https://www.youtube.com/channel/UCeunCRTBkjHWynMl4I4le_A)
