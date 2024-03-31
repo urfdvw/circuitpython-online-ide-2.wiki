@@ -25,18 +25,23 @@ CircuitPython Online IDE Plot example
 Select/unselect "Use first column as x-axis" to see the difference.
 """
 import math
-from time import sleep, monotonic
+from time import sleep
 
-time_start = monotonic()
-# 'startplot:' is the start indicator
+# print start indicator -----------------------------------------------
+print('startplot:', 't*cos(t)', 't*sin(t)', 't*sin(-t)')
+# `startplot:` is the start indicator
 # column names separated by `,` in `print()`, no space in names.
-print('startplot:', 't*cos(t)', 't*sin(t)')
-for i in range(100):
-    sleep(0.1)
-    t = monotonic() - time_start
-    # print the data for plotting
+# ---------------------------------------------------------------------
+
+for x in range(100):
+    sleep(0.05) # for slower animation, and stable serial communication
+    t = 2 * math.pi / (N - 1) * x
+
+    # print a row of data (a dot on the graph) ------------------------
+    print(t * math.cos(t), t * math.sin(t), t * math.sin(-t))
+    # print plot data
     # column separated by `,` in `print()`
-    print(t*math.cos(t), t*math.sin(t))
+    # -----------------------------------------------------------------
 ```
 
 ## Settings
