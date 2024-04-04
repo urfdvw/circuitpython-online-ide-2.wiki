@@ -5,9 +5,9 @@
 - [[Layout]]
 - [[Folder View]]
 - [[Editor]]
-- [[Serial Console (raw)]]
+- [[Serial Console]]
 - [[Settings]]
-- [[Plot (raw)]]
+- [[Plot]]
 - [[Backup]]
 
 ### Tutorials
