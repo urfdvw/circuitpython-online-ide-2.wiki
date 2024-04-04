@@ -2,7 +2,7 @@
 - To open **Editor** settings: Settings -> **Editor**
 
 ## Code Editor <!-- Main Component -->
-The CircuitPython Online IDE uses **Ace** as its code editor, providing a wide range of coding features. Learn more [here](https://ace.c9.io/).
+The CircuitPython Online IDE uses [Ace](https://ace.c9.io/) as its code editor, providing a wide range of coding features.
 
 ### Keyboard Shortcuts
 For basic Code Editor shortcuts, please check the [Ace Editor Default Keyboard Shortcuts](https://github.com/ajaxorg/ace/wiki/Default-Keyboard-Shortcuts).
