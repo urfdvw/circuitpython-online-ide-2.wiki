@@ -28,15 +28,6 @@ either periodically or upon request.
 - To enable periodic backup, navigate to **Backup** settings and check "Auto backup by period."
 - Adjust the backup period in **Backup** settings as required.
 
-## Settings
-- Auto backup by period:
-    - Check this item to enable periodic backup.
-- Backup period length (minutes):
-    - This is only effective when periodic backup is enabled.
-- Clean up before each backup:
-    - When checked, all contents within the backup folder will be deleted prior to backup.
-    - If unchecked, the backup process will only overwrite files with matching names.
-    
 ## Notes
 - It is strongly recommended to backup to a local folder with cloud synchronization or Git enabled.
     - Enabling GitHub Desktop allows for easy viewing of changes.

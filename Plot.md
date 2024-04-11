@@ -45,16 +45,5 @@ for x in range(N):
     # -----------------------------------------------------------------
 ```
 
-## Settings
-- Use first column as x-axis:
-    - When checked, the first data column will be used for the x-axis.
-    - Otherwise, all columns of the data are considered parallel y-axes,
-        and the x-axis on the figure will be the index.
-- Truncate history points:
-    - When checked, will only keep up to a certain number of data points.
-    - Otherwise, will keep all history.
-- Maximum number of history points to keep:
-    - This is only effective when "Truncate history points" is checked.
-
 ## Notes
 - The plot can be real-time if you keep the plot tab open while the data is being generated.
