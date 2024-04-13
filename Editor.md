@@ -11,8 +11,8 @@ Below are CircuitPython-related shortcuts. *MacOS shortcuts in parentheses.*
 
 System Related:
 - [Ctrl-S] ([Cmd-S]): Save the file.
-- [Ctrl-Shift-C] ([Ctrl-C]): Send "ctrl-c" signal to the microcontroller.
-- [Ctrl-Shift-D] ([Ctrl-D]): Send "ctrl-d" signal to the microcontroller.
+- [Ctrl-Shift-C] ([Ctrl-C]): Send a "ctrl-c" signal to the microcontroller.
+- [Ctrl-Shift-D] ([Ctrl-D]): Send a "ctrl-d" signal to the microcontroller.
 
 REPL Mode Specific:
 - [Ctrl-Enter] ([Cmd-Enter]): Run the current cell.
@@ -34,5 +34,5 @@ REPL Mode Specific:
 Quick Access:
 - **SAVE**: Save the file.
 
-Folded in the Three Dots `⋮`:
+Options in the Three Dots `⋮` menu:
 - **Pop Up**: Detach this tab into a standalone window, useful for multi-monitor setups.
