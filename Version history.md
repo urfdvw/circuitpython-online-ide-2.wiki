@@ -16,3 +16,13 @@ Significant updates from version 1.0 Beta include:
     - Maintainability
 
 Please note: Due to the high frequency of bug fixes in the Alpha stage, patch version numbers will not be assigned until the update to Beta.
+
+## Version 1.0 Beta
+
+- IDE: https://urfdvw.github.io/CircuitPython-online-IDE/
+- GitHub Repo: https://github.com/urfdvw/CircuitPython-online-IDE/
+
+## Version 0.1
+
+- IDE: https://urfdvw.github.io/circuitpython-online-ide-0/
+- GitHub Repo: https://github.com/urfdvw/circuitpython-online-ide-0
