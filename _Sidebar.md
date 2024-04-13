@@ -11,7 +11,7 @@
 - [[Backup]]
 
 ### Tutorials
-- [[Editor-Serial Workflow]]
+<!-- - [[Editor-Serial Workflow]] -->
 - [[How to use the IDE without Internet]]
 
 ### Project Information
