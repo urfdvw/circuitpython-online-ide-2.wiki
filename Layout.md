@@ -6,21 +6,22 @@
 - **Borders**: The areas along the left, right, and bottom edges.
     - Each border area is a special kind of tab set.
 
-## Menu
-In the menu bar, you have options on the left and indicators on the right
-### Options
-- CircuitPython Online IDE: Get information of this IDE
-- Connect: Connect the IDE to external resources
-- Tools: open tabs of different features
-- Help: Get help and documentation
-### Indicators
-- CircuitPy Drive connection indicator
-- Serial Port connection indicator
-- Backup Folder connection indicator
-    - Only visible when connected
-- Time
-    - Can be turned on/off in "Global" settings
+## Menu structure
+In the menu bar, options are located on the left, while indicators are on the right.
 
+### Options
+- CircuitPython online IDE: Access information about this IDE.
+- Connect: Establish connections.
+- Tools: Open tabs with various features.
+- Help: Access help resources and documentation.
+
+### Indicators
+- CircuitPy drive connection indicator
+- Serial port connection indicator
+- Backup folder connection indicator
+    - This is only visible when a connection is established.
+- Time
+    - This can be toggled shown or hidden in the "Global" settings.
 
 ## Tab Management
 - Upon startup, four tabs are automatically opened:
