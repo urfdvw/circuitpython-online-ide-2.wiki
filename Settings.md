@@ -1,16 +1,17 @@
-The Settings tab is on the right border on start.
-- click the label to show or hide the settings
-- drag the label to move it to other tab sets or border
+## Settings tab
+
+The Settings tab is located on the right border at startup.
+- Click the label to toggle the display of the settings.
+- Drag the label to move the tab to other tab sets or borders.
 
 ## How to use
-- Choose the category of the settings on the top.
-    - setting category name are the same as the tab name it is affecting
-    - use the left and right error to show more category
-- The settings are not effected until you click on "Apply"
-- The settings will be remembered in browser under "cookies and site data".
-    - so next time you use the IDE your settings will remain.
-    - you will need to enable "cookies and site data" for the settings to work properly.
-    - if you clean the "cookies and site data" in the browser, and refresh the IDE page, all settings are going to back to default.
+- Select the settings category at the top. Each category name corresponds to the tab it affects.
+- Use the left and right arrows to navigate through more categories.
+- Changes to settings are not applied until you click "Apply."
+- Settings are saved in the browser under "cookies and site data" so that:
+    - Your settings are preserved for future sessions.
+    - You must enable "cookies and site data" for the settings to function properly.
+    - Clearing "cookies and site data" in your browser and refreshing the IDE page will reset all settings to default.
 
 ## MISC
-- Things stored in "cookies and site data" are confined to the visible settings in the settings tab. No personal data are stored or transferred through the internet.
+- Data stored in "cookies and site data" is limited to the visible settings in the Settings tab. No personal data is stored or transmitted over the internet.
