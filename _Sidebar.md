@@ -1,7 +1,7 @@
 - [[Home]]
+- [[Quick start]]
 
 ### IDE Help
-- [[Quick start]]
 - [[Layout]]
 - [[Folder View]]
 - [[Editor]]
