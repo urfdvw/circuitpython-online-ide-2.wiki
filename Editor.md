@@ -32,7 +32,7 @@ REPL Mode Specific:
 ### Buttons
 
 Quick Access:
-- **Save**: Save the file.
+- **SAVE**: Save the file.
 
 Folded in the Three Dots `⋮`:
 - **Pop Up**: Detach this tab into a standalone window, useful for multi-monitor setups.
