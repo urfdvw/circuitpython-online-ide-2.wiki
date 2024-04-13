@@ -1,5 +1,5 @@
-The **Settings tab** is located on the right border at startup.
-- Click the label to toggle the display of the **Settings tab**.
+The **Settings tab** is located on the right border on startup.
+- Click the label on the border to toggle the display of the **Settings tab**.
 - Drag the label to move the tab to other tab sets or borders.
 
 ## How to use

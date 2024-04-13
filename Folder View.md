@@ -1,7 +1,8 @@
-- The **Folder View** tab is located on the left border at startup.
-    - Click the label to toggle the display of the **Folder View**.
+- The **Folder View** tab is located on the left border on startup.
+    - Click the label on the border to toggle the display of the **Folder View**.
     - Drag the label to move the tab to other tab sets or borders.
 - To open **Folder View** settings: Settings -> Folder View
+- To connect to the CircuitPy, please follow "Step 1" in the **Navigation** Tab.
 - To connect to the CircuitPy drive directly: Menu -> Connect -> CircuitPy Drive
 
 ## How to Use
