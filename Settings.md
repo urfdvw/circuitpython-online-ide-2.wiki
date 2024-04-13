@@ -1,5 +1,3 @@
-## Settings tab
-
 The Settings tab is located on the right border at startup.
 - Click the label to toggle the display of the settings.
 - Drag the label to move the tab to other tab sets or borders.
