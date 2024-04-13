@@ -1,10 +1,26 @@
 ## Interface Layout
-- **Menu Bar**: This is the horizontal bar located at the very top.
+- **Menu**: This is the horizontal bar located at the very top.
 - **Center**: The central part of the interface
     - Containing one or more tab sets.
     - Initially featuring two tab sets, each with a single tab.
 - **Borders**: The areas along the left, right, and bottom edges.
     - Each border area is a special kind of tab set.
+
+## Menu
+In the menu bar, you have options on the left and indicators on the right
+### Options
+- CircuitPython Online IDE: Get information of this IDE
+- Connect: Connect the IDE to external resources
+- Tools: open tabs of different features
+- Help: Get help and documentation
+### Indicators
+- CircuitPy Drive connection indicator
+- Serial Port connection indicator
+- Backup Folder connection indicator
+    - Only visible when connected
+- Time
+    - Can be turned on/off in "Global" settings
+
 
 ## Tab Management
 - Upon startup, four tabs are automatically opened:
