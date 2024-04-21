@@ -1,3 +1,12 @@
+## Version 2.0.0 Beta
+Released on April 21st, 2024.
+
+Significant updates from version 1.0 Beta include:
+- Bug fixes
+- Backup Folder feature
+- Improved UX
+- Documentations are complete
+
 ## Version 2.0 Alpha
 Released on January 15th, 2024.
 
@@ -19,8 +28,8 @@ Please note: Due to the high frequency of bug fixes in the Alpha stage, patch ve
 
 ## Version 1.0 Beta
 
-- IDE: https://urfdvw.github.io/CircuitPython-online-IDE/
-- GitHub Repo: https://github.com/urfdvw/CircuitPython-online-IDE/
+- IDE: https://urfdvw.github.io/circuitpython-online-ide-1/
+- GitHub Repo: https://github.com/urfdvw/circuitpython-online-ide-1
 
 ## Version 0.1
 
