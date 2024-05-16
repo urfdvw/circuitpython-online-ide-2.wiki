@@ -1,3 +1,9 @@
+## Version 2.0.0 Beta.1
+Released on May 15th, 2024
+
+Significant updates from version 2.0.0 Beta include:
+- Bug fixes
+
 ## Version 2.0.0 Beta
 Released on April 21st, 2024.
 
