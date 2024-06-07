@@ -1,3 +1,10 @@
+## Version 2.0.0 Beta.2
+Released on June 7th, 2024
+
+Significant updates from version 2.0.0 Beta include:
+- added channel control: `dev` and `beta`
+- added Widget Tab in the tools in menu bar
+
 ## Version 2.0.0 Beta.1
 Released on May 15th, 2024
 
